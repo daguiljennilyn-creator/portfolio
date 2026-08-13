@@ -10,7 +10,7 @@ export function Footer() {
           <a href="https://linkedin.com" target="_blank" rel="noreferrer" className="hover:text-indigo-600">
             LinkedIn
           </a>
-          <a href="https://gmail.com" className="hover:text-indigo-600">
+          <a href="https://mail.com" className="hover:text-indigo-600">
             Email
           </a>
         </div>
