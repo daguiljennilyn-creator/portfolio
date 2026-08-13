@@ -1,4 +1,5 @@
-import { Card } from "../features/card";
+import { CollapsibleCard } from "../features/card";
+import { Button } from "../features/button";
 
 const experience = [
   {
@@ -14,36 +15,43 @@ const education = [
     school: "School Name",
     degree: "Degree / Course",
     period: "20XX — 20XX",
+    description: "Relevant coursework, achievements, or honors here.",
   },
 ];
 
 export function Resume() {
   return (
-    <section id="resume" className="py-16 max-w-4xl mx-auto px-6">
-      <h2 className="text-3xl font-bold mb-6">Resume</h2>
+    <section id="resume" className="py-16 max-w-4xl mx-auto px-4 sm:px-6">
+      <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-6">
+        <h2 className="text-2xl sm:text-3xl font-bold">Resume</h2>
+        <Button className="w-full sm:w-auto" onClick={() => window.open("/resume.pdf", "_blank")}>
+          Download PDF
+        </Button>
+      </div>
 
       <h3 className="text-xl font-semibold mb-3">Experience</h3>
       <div className="space-y-4 mb-10">
         {experience.map((job) => (
-          <Card key={job.role}>
-            <div className="flex justify-between items-start mb-1">
-              <h4 className="font-semibold">{job.role} · {job.company}</h4>
-              <span className="text-sm text-gray-500">{job.period}</span>
-            </div>
-            <p className="text-gray-600 text-sm">{job.description}</p>
-          </Card>
+          <CollapsibleCard
+            key={job.role}
+            title={`${job.role} · ${job.company}`}
+            subtitle={job.period}
+          >
+            {job.description}
+          </CollapsibleCard>
         ))}
       </div>
 
       <h3 className="text-xl font-semibold mb-3">Education</h3>
       <div className="space-y-4">
         {education.map((edu) => (
-          <Card key={edu.school}>
-            <div className="flex justify-between items-start">
-              <h4 className="font-semibold">{edu.degree} · {edu.school}</h4>
-              <span className="text-sm text-gray-500">{edu.period}</span>
-            </div>
-          </Card>
+          <CollapsibleCard
+            key={edu.school}
+            title={`${edu.degree} · ${edu.school}`}
+            subtitle={edu.period}
+          >
+            {edu.description}
+          </CollapsibleCard>
         ))}
       </div>
     </section>

@@ -1,20 +1,18 @@
 import { Header } from "../components/header";
 import { Footer } from "../components/footer";
-import { Hero } from "../pages/hero"; 
-import { About } from "./about";
-import { Resume } from "./resume";
-import { Contact } from "./contact";
+import { Hero, About, Resume, Contact } from ".";
+
 export default function Home() {
   return (
-    <>
+    <div className="min-h-screen bg-gradient-to-b from-indigo-50 via-white to-white">
       <Header />
       <main>
-        <Hero/>
+        <Hero />
         <About />
-        <Contact />
         <Resume />
+        <Contact />
       </main>
       <Footer />
-    </>
+    </div>
   );
 }

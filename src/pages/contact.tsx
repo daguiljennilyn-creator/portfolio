@@ -12,8 +12,8 @@ export function Contact() {
   };
 
   return (
-    <section id="contact" className="py-16 max-w-2xl mx-auto px-6">
-      <h2 className="text-3xl font-bold mb-6">Get in Touch</h2>
+    <section id="contact" className="py-16 max-w-2xl mx-auto px-4 sm:px-6">
+      <h2 className="text-2xl sm:text-3xl font-bold mb-6">Get in Touch</h2>
       <Card>
         <form onSubmit={handleSubmit} className="space-y-4">
           <input
@@ -36,7 +36,7 @@ export function Contact() {
             value={form.message}
             onChange={(e) => setForm({ ...form, message: e.target.value })}
           />
-          <Button type="submit">Send Message</Button>
+          <Button type="submit" className="w-full sm:w-auto">Send Message</Button>
         </form>
       </Card>
     </section>
