@@ -4,18 +4,18 @@ import { Button } from "../features/button";
 const experience = [
   {
     role: "Frontend Developer",
-    company: "Company Name",
+    company: "XYG COMPANY",
     period: "2023 — Present",
-    description: "Brief description of what you did in this role.",
+    description: " I build responsive, user-friendly interfaces using HTML, tailwindCSS,typescript, react, and node.js . I turn designs into working websites that look great on phones and computers",
   },
 ];
 
 const education = [
   {
-    school: "School Name",
-    degree: "Degree / Course",
+    school: "CPC",
+    degree: "IT",
     period: "20XX — 20XX",
-    description: "Relevant coursework, achievements, or honors here.",
+    description: "MAJOR IN PROGRAMMING",
   },
 ];
 
